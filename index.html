@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sidebar Menu</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-cyan-400 flex justify-center items-center ">
+
+  <div class="bg-gray-100 shadow-lg rounded p-5 w-64">
+    <!-- Header -->
+    <div class="flex justify-between items-center mb-6">
+      <h1 class="text-2xl font-bold">Menu</h1>
+      <button class="p-2 bg-white rounded shadow">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Menu Items -->
+    <ul class="space-y-3">
+      <li>
+        <a href="#" class="flex items-center p-3 rounded border shadow bg-gray-50 hover:bg-gray-200 font-bold text-lg">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-3" viewBox="0 0 20 20" fill="currentColor">
+            <path d="M10.707 1.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 9.414V17a1 1 0 001 1h3a1 1 0 001-1v-3h2v3a1 1 0 001 1h3a1 1 0 001-1V9.414l.293.293a1 1 0 001.414-1.414l-7-7z" />
+          </svg>
+          Home
+        </a>
+      </li>
+      <li>
+        <a href="#" class="flex items-center p-3 rounded border shadow bg-gray-50 hover:bg-gray-200 font-bold text-lg">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-3" fill="currentColor" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M10 10a4 4 0 100-8 4 4 0 000 8zm-6 8a6 6 0 1112 0H4z" clip-rule="evenodd"/>
+          </svg>
+          Profile
+        </a>
+      </li>
+      <li class="">
+        <a href="#" class="flex items-center p-3 rounded border shadow bg-gray-50 hover:bg-gray-200 font-bold text-lg">
+          <i class="fa-solid fa-gear h-5 w-5 mr-3"></i>
+          Settings
+        </a>
+      </li>
+      <li>
+        <a href="#" class="flex items-center p-3 rounded border shadow bg-gray-50 hover:bg-gray-200 font-bold text-lg">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-3" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M2.94 6.94A1.5 1.5 0 004.5 6h11a1.5 1.5 0 011.06.44l-6.06 4.88-6.06-4.88z"/>
+            <path d="M18 8.13l-6.8 5.47a1.5 1.5 0 01-1.9 0L2.5 8.13V14.5A1.5 1.5 0 004 16h12a1.5 1.5 0 001.5-1.5V8.13z"/>
+          </svg>
+          Messages
+        </a>
+      </li>
+      <li>
+        <a href="#" class="flex items-center p-3 rounded border shadow bg-gray-50 hover:bg-gray-200 font-bold text-lg">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-3" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M3 4a1 1 0 011-1h6a1 1 0 110 2H5v10h5a1 1 0 110 2H4a1 1 0 01-1-1V4z"/>
+            <path d="M12.293 9.293a1 1 0 011.414 0L17 12.586V11a1 1 0 112 0v4a1 1 0 01-1 1h-4a1 1 0 110-2h1.586l-3.293-3.293a1 1 0 010-1.414z"/>
+          </svg>
+          Logout
+        </a>
+      </li>
+    </ul>
+  </div>
+
+</body>
+</html>
